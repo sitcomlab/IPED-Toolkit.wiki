@@ -1,4 +1,5 @@
 Content:
-1.[Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/Introduction)
-2.[Database evaluation](https://github.com/TobiTobsen92/IPED-Development/wiki/Database-Evaluation)
-3.[Database](https://github.com/TobiTobsen92/IPED-Development/wiki/Database)
+
+*[Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/Introduction)
+*[Database evaluation](https://github.com/TobiTobsen92/IPED-Development/wiki/Database-Evaluation)
+*[Database](https://github.com/TobiTobsen92/IPED-Development/wiki/Database)
