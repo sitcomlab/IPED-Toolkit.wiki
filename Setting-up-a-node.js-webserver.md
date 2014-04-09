@@ -10,4 +10,5 @@ var http = require("http"); //loading the http module
 http.createServer(function(req, res){	//create a new server instance
 res.writeHeader(200, {"Content-Type" : "text/plain"});	//Set the content-type of the response
 res.end("Es geht!");	//a little response message
-}).listen(8080); //the server will listen on port 8080```
+}).listen(8080); //the server will listen on port 8080
+```
