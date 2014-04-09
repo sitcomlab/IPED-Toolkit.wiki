@@ -10,9 +10,10 @@ Node.js is now being installed, but to get started you have to define the webser
 ```javascript
 var http = require("http"); //loading the http module
 http.createServer(function(req, res){	//create a new server instance
-res.writeHeader(200, {"Content-Type" : "text/plain"});	//Set the content-type of the response
-res.end("Es geht!");	//a little response message
+	res.writeHeader(200, {"Content-Type" : "text/html"});	//Set the content-type of the response
+	res.end("<!DOCTYPE HTML><head><title>IPED-Development</title></head><body><h1>Welcome!</h1></body></html>");	//a little response message
 }).listen(8080); //the server will listen on port 8080
+
 ```
 
 ## Running the test-server 
