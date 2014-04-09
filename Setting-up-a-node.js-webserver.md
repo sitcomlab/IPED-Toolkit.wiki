@@ -24,4 +24,4 @@ To start the server just run `node *yourfilename*.js`. So in this scenario the c
 
 last but not least just open your web-browser and enter the servers adress where you installed node.js, following a ":" and the portnumber you stated in the javascript-file. 
 Following the example given above, imagine the servers IP where you installed node.js on would be 123.123.1.1. 
-To access the server you would need to enter `123123.1.1:8080` into your browsers adress bar. 
+To access the server you would need to enter `123.123.1.1:8080` into your browsers adress bar. 
