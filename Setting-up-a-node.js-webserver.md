@@ -18,5 +18,5 @@ res.end("Es geht!");	//a little response message
 ## Running the test-server 
 
 After the following steps you are able to run the test-server. You installed node.js and created a javascript-file containing the necessary information. 
-To start the server just run `node *yourfilename*.js`. So, in this scenario you would just run `node test.js`. 
+To start the server just run `node *yourfilename*.js`. So in this scenario the command would be `node test.js`. 
 
