@@ -1,6 +1,6 @@
 # IPED - Setup OrientDB
 
-## Table of Content
+#### Table of Content
 1. Preparation (Java)
 2. Installing OrientDB
 3. Creating User(s)
@@ -31,21 +31,26 @@
 ## 3. Creating User(s)
 * (If you should not already downloaded the latest version of OrientDB to your computer do it and unzip it.)
 * Search in the local files (orientdb-communtiy-1.7-rc2/config) for the file `orientdb-server-config.xml`
-* Open it in random Editor and change the user element
-* `<users>` <br/> `<user resources="*" name="root" password="QSDJQS7YDQSIODNL2NSJDKSdsjfkdshIQSUDBSQD" />` <br/> `<user resources="*" name="sitcomlab" password="#######"/>` <br/> `</users>`
+* Open it in random Editor and change the user element<br/>
+```xml
+<users>
+	<user resources="*" name="root" password="QSDJQS7YDQSIODNL2NSJDKSdsjfkdshIQSUDBSQD" />
+	<user resources="*" name="sitcomlab" password="#######"/>
+</users>
+```
 * Save and upload the file via FTP to the right server-directory and overwrite the file.
 
 ## 4. Creating a new Database
 * If everything is okay, you should be able to use the GUI in your browser. Go to:<br/> [giv-sitcomlab.uni-muenster.de:2480](giv-sitcomlab.uni-muenster.de:2480)
 * A popup should open and ask you for authentication
 * Login with:
-** Account: `sitcomlab`
-** Password: `#######`
+	* Account: `sitcomlab`
+	* Password: `#######`
 * Database: CREATE NEW DATABASE
-** Name: `IPED-TEST`
-** Type: `graph`
-** Storage type: `plocal`
-** User: `sitcomlab`
-** Password: `#######`
+	* Name: `IPED-TEST`
+	* Type: `graph`
+	* Storage type: `plocal`
+	* User: `sitcomlab`
+	* Password: `#######`
 * If you created the new database, it should show up in the dropdown-list
 * Select it and login into it
