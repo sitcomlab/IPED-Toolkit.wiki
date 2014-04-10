@@ -1,7 +1,11 @@
 #### Table of content
 
-1. GET all nodes
-2. GET all information about one node
+1. [GET all nodes](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+2. [GET all information about one node](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+3. [GET next node](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+3.1 [GET next node to left side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+3.2 [GET next node straight ahead](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+3.3 [GET next node to right side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
 
 ***
 
@@ -17,7 +21,7 @@ GET | nodes
 
 Status | Response | Values
 -------|----------|-------
-200 | {} |
+200 | {nodes:[{"id":"\<node-ID>",<br/>"url":"<url>",<br/> "gpsPosition":"<latitude,longitude>"}]} | INT<br/> STRING <br/>STRING
 400 | {"error": ""} |
 500 | {"error": "Something went wrong. Please try again later."}
 
@@ -34,6 +38,6 @@ id | INT
 
 Status | Response | Values
 -------|----------|-------
-200 | {nodes:[""]} |
+200 | {node:[{"id":<id>"}]} | INT
 400 | {"error": ""} |
 500 | {"error": "Something went wrong. Please try again later."}
