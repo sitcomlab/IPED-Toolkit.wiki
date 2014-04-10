@@ -1,5 +1,3 @@
-# IPED - Define a OrientDB-Schema
-
 #### Table of Content
 1. Preparation
 2. 
