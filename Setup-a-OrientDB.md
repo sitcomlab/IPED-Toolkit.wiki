@@ -1,5 +1,3 @@
-# IPED - Setup OrientDB
-
 #### Table of Content
 1. Preparation (Java)
 2. Installing OrientDB
