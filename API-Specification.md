@@ -2,10 +2,10 @@
 
 1. [GET all nodes](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
 2. [GET all information about one node](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
-3. [GET next node](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
-3.1 [GET next node to left side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
-3.2 [GET next node straight ahead](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
-3.3 [GET next node to right side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)
+3. [GET next node](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)<br/>
+3.1 [GET next node to left side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)<br/>
+3.2 [GET next node straight ahead](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)<br/>
+3.3 [GET next node to right side](https://github.com/TobiTobsen92/IPED-Development/wiki/API-Specification)<br/>
 
 ***
 
