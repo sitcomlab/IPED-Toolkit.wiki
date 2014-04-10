@@ -34,7 +34,7 @@
 * Open it in random Editor and change the user element<br/>
 ```xml
 <users>
-	<user resources="*" name="root" password="QSDJQS7YDQSIODNL2NSJDKSdsjfkdshIQSUDBSQD" />
+	<user resources="*" name="root" password="#######" />
 	<user resources="*" name="sitcomlab" password="#######"/>
 </users>
 ```
