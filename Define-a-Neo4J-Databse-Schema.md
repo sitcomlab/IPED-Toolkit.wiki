@@ -6,8 +6,8 @@
 * * * 
 
 ## 1. The Graph
-(for testing)
-![testgraph](https://github.com/TobiTobsen92/IPED-Development/blob/master/testgraph.png "Testgraph")
+(for testing)<br/>
+![testgraph](http://github.com/TobiTobsen92/IPED-Development/blob/master/testgraph.png "Testgraph")
 
 ## 2. Creating Nodes
 (for testing)
