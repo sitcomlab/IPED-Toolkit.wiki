@@ -11,6 +11,7 @@
 
 ## 2. Creating Nodes
 (for testing)
+* Source:[http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html](http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html)
 * Creating Nodes
 ```
 create (v:Video {id: 1, gps: "51.9634296,7.6178207", url: "media/video/task_01"})
@@ -46,5 +47,3 @@ match (v:Video) where v.id = 3 match (q:Video) where q.id = 4 create (v)-[:relat
 match (v:Video) where v.id = 4 match (q:Video) where q.id = 3 create (v)-[:related]->(q)
 match (v:Video) where v.id = 4 match (q:Video) where q.id = 1 create (v)-[:related]->(q)
 ```
-<br/>
-* Source:[http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html](http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html)
