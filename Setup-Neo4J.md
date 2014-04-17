@@ -19,14 +19,33 @@
 
 ## 2. Installing Neo4J
 
-```
-wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add - 
-echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list
-```
-`apt-get update`<br/>
-`apt-get install neo4j`
+* Source: [http://docs.neo4j.org/chunked/stable/server-installation.html](http://docs.neo4j.org/chunked/stable/server-installation.html)
+* 
+* 
+* 
 
-## 3. Creating User(s)
+
+## 3. Configurate the Neo4J-Server
+* Source: http://docs.neo4j.org/chunked/stable/security-server.html](http://docs.neo4j.org/chunked/stable/security-server.html)
+* Because the Neo4J-Server runs only under "localhost:7474" you need get access over the webinterface by using http. Go to the directory:<br/>
+`conf`
+* If you don't have install the Nano-Editor:<br/>
+`sudo apt-get install nano`
+* Open the propertie-file<br/>
+`sudo nano neo4j-server.properties`
+* and uncommend the following line:<br/>
+```
+# http port (for all data, administrative, and UI access)
+org.neo4j.server.webserver.port=7474
+
+#let the webserver only listen on the specified IP. Default
+#is localhost (only accept local connections). Uncomment to allow
+#any connection.
+#org.neo4j.server.webserver.address=0.0.0.0
+```
+
+
+## 4. Creating User(s)
 * (If you should not already downloaded the latest version of OrientDB to your computer do it and unzip it.)
 * Search in the local files (orientdb-communtiy-1.7-rc2/config) for the file `orientdb-server-config.xml`
 * Open it in random Editor and change the user element<br/>
@@ -38,7 +57,7 @@ echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.
 ```
 * Save and upload the file via FTP to the right server-directory and overwrite the file.
 
-## 4. Creating a new Database
+## 5. Creating a new Database
 * If everything is okay, you should be able to use the GUI in your browser. Go to:<br/> [giv-sitcomlab.uni-muenster.de:2480](giv-sitcomlab.uni-muenster.de:2480)
 * A popup should open and ask you for authentication
 * Login with:
