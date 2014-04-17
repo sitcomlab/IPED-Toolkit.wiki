@@ -7,7 +7,7 @@
 
 ## 1. The Graph
 (for testing)<br/>
-![testgraph](http://github.com/TobiTobsen92/IPED-Development/blob/master/testgraph.png "Testgraph")
+![testgraph](https://raw.githubusercontent.com/TobiTobsen92/IPED-Development/master/testgraph.png?token=5202984__eyJzY29wZSI6IlJhd0Jsb2I6VG9iaVRvYnNlbjkyL0lQRUQtRGV2ZWxvcG1lbnQvbWFzdGVyL3Rlc3RncmFwaC5wbmciLCJleHBpcmVzIjoxMzk4MzQ2NDk0fQ%3D%3D--7edb258a7b0777c45e3359d5d097292be0cff12b "Testgraph")
 
 ## 2. Creating Nodes
 (for testing)
