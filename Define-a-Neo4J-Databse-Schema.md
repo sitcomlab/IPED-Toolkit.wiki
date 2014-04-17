@@ -11,7 +11,7 @@
 
 ## 2. Creating Nodes
 (for testing)
-* Source:[http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html](http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html)
+* Source: [http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html](http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html)
 * Creating Nodes
 ```
 create (v:Video {id: 1, gps: "51.9634296,7.6178207", url: "media/video/task_01"})
