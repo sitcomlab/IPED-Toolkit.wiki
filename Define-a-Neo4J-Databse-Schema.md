@@ -1,10 +1,15 @@
 #### Table of Content
-1. Creating Nodes
-2. Creating Relationships
+1. The Graph
+2. Creating Nodes
+3. Creating Relationships
 
 * * * 
 
-## 1. Creating Nodes
+## 1. The Graph
+(for testing)
+![testgraph](https://github.com/TobiTobsen92/IPED-Development/blob/master/testgraph.png "Testgraph")
+
+## 2. Creating Nodes
 (for testing)
 * Creating Nodes
 ```
@@ -18,7 +23,7 @@ create (v:Video {id: 4, gps: "51.9627494,7.6201791", url: "media/video/task_04"}
 `match (i:Video) return i`
 
 
-## 2. Creating Relationships
+## 3. Creating Relationships
 (for testing)
 * Creating Relationships
 * For the 1st node:
