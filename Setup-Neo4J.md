@@ -20,8 +20,8 @@
 ## 2. Installing Neo4J
 
 ```
-wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add - echo 
-'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list
+wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add - 
+echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list
 ```
 `apt-get update`<br/>
 `apt-get install neo4j`
