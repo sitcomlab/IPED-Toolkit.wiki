@@ -1,14 +1,15 @@
 #### Table of Content
-1. Preparation (Java)
-2. Installing OrientDB
+1. Installing Java 7
+2. Installing Neo4J
 3. Creating User(s)
 4. Creating a new Database
 
 * * * 
 
 ## 1. Preparation (Java)
-* Login in your server
-* We can't use the Sun Java, we need to install the Oracle Version of Java
+* Login in to your server
+* We make use of Oracle Java (Source: [http://www.delimited.io/blog/2014/1/15/getting-started-with-neo4j-on-ubuntu-server](http://www.delimited.io/blog/2014/1/15/getting-started-with-neo4j-on-ubuntu-server) )
+* First, you have to update the server:<br/> `sudo apt-get update`
 * Because there is a problem with the "add-apt-repository: command not found" we have to install a little package:<br/> `sudo apt-get install python-software-properties`
 * The next step is to add the Java Repository<br/> `sudo add-apt-repository ppa:webupd8team/java`
 * Update the package-list:<br/> `sudo apt-get update`
@@ -16,15 +17,11 @@
 * Finally check if everything is okay<br/> `java -version`
 * and <br/> `javac -version`
 
-## 2. Installing OrientDB
-* (Source: [https://www.digitalocean.com/community/articles/how-to-install-and-use-orientdb-on-an-ubuntu-12-04-vps](https://www.digitalocean.com/community/articles/how-to-install-and-use-orientdb-on-an-ubuntu-12-04-vps))
-* Go to your /HOME-Directory<br/> `cd`
-* Clone the OrientDB Repository<br/> `sudo git clone https://github.com/orientechnologies/orientdb.git`
-* Change to directory orientdb<br/> `cd orientdb`
-* And install OrientDB with the command<br/> `sudo ant clean install`
-* Finish the building with<br/> `cd ../releases/orientdb*`
-* And go to the /bin-Directory<br/> `cd bin`
-* Start the OrientDB with the command<br/> `./server.sh`
+## 2. Installing Neo4J
+
+* `wget -O - http://debian.neo4j.org/neotechnology.gpg.key | apt-key add -echo 'deb http://debian.neo4j.org/repo stable/' > /etc/apt/sources.list.d/neo4j.list`<br/>
+* `apt-get update`<br/>
+* `apt-get install neo4j`
 
 ## 3. Creating User(s)
 * (If you should not already downloaded the latest version of OrientDB to your computer do it and unzip it.)
