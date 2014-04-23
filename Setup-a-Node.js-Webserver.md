@@ -40,7 +40,7 @@ console.log("App listens on http://localhost:8080");
 * Change to your terminal/console and go to the folder: "<USERNAME>:∼/IPED Development"
 * Start the Node.js-Server with<br/>
 `node server.js`
-* (the latest version is stored in GitHub)
+* **Attention: the latest version is stored in GitHub**
 
 ## 4. Configurate the webserver
 * Source: [http://github.com/nodejitsu/forever](http://github.com/nodejitsu/forever)
