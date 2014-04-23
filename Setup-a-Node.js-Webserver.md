@@ -18,7 +18,7 @@
 * First go to the directory of your application. In this folder you will install the packages. This is usefully, because you can use different packages in different applications and sometimes with different package-versions (our folder: "<USERNAME>:∼/IPED Development"):<br/>
 `npm install express`
 
-## 3. Creating a webserver
+## 3. Creating a webserver (Example)
 * Create a new JS-File named "server.js" on your local computer:<br/>
 ```javascript
 var express = require('express');
@@ -40,6 +40,7 @@ console.log("App listens on http://localhost:8080");
 * Change to your terminal/console and go to the folder: "<USERNAME>:∼/IPED Development"
 * Start the Node.js-Server with<br/>
 `node server.js`
+* (the latest version is stored in GitHub)
 
 ## 4. Configurate the webserver
 * Source: [http://github.com/nodejitsu/forever](http://github.com/nodejitsu/forever)
