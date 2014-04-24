@@ -1,7 +1,6 @@
 #### Wiki-Navigation
 * [Go back to the Overview](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
-* [Last step](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
-* [Next step](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
+* [First step](https://github.com/TobiTobsen92/IPED-Development/wiki/(V1.0)-Introduction)
 
 * * * 
 
