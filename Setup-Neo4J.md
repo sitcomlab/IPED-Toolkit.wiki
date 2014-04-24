@@ -1,8 +1,7 @@
 #### Table of Content
-1. Installing Java 7
+1. Preparation (Java)
 2. Installing Neo4J
-3. Creating User(s)
-4. Creating a new Database
+3. Configurate the Neo4J-Server
 
 * * * 
 
