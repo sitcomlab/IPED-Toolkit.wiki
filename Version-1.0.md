@@ -4,7 +4,6 @@
 * * * 
 
 ## Documentation
-
 1. [Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/Introduction)<br/>
 2. Documentation<br/>
 2.1 Server Configuration<br/>
