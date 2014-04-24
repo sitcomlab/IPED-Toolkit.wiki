@@ -1,6 +1,14 @@
+#### Wiki-Navigation
+* [Go back to the Overview](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
+* [Last step](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
+* [Next step](https://github.com/TobiTobsen92/IPED-Development/wiki/Overview)
+
+* * * 
 #### Download: [Link](https://github.com/TobiTobsen92/IPED-Development/releases)
 
-## Documentation
+* * *
+
+## Steps
 1. [Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/(V1.0)-Introduction)<br/>
 2. Documentation<br/>
 2.1 Server Configuration<br/>
