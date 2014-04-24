@@ -5,12 +5,12 @@
 
 * * * 
 
+**Attention: All data are just data for testing**
+
 ## 1. The Graph
-(for testing)<br/>
 ![testgraph](https://raw.githubusercontent.com/TobiTobsen92/IPED-Development/master/wiki/testgraph.png?token=5202984__eyJzY29wZSI6IlJhd0Jsb2I6VG9iaVRvYnNlbjkyL0lQRUQtRGV2ZWxvcG1lbnQvbWFzdGVyL3dpa2kvdGVzdGdyYXBoLnBuZyIsImV4cGlyZXMiOjEzOTg4NTMyNTZ9--608baf4795096919e643653d20989d17139c22cb "Testgraph")
 
 ## 2. Creating Nodes
-(for testing)
 * Source: [http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html](http://docs.neo4j.org/chunked/2.0.2/cypherdoc-create-nodes-and-relationships.html)
 * Creating Nodes
 ```
@@ -25,7 +25,6 @@ create (v:Video {id: 4, gps: "51.9627494,7.6201791", url: "media/video/task_04"}
 
 
 ## 3. Creating Relationships
-(for testing)
 * Creating Relationships
 * For the 1st node:
 ```
