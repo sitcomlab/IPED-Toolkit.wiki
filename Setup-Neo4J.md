@@ -43,31 +43,3 @@ org.neo4j.server.webserver.port=7474
 #any connection.
 #org.neo4j.server.webserver.address=0.0.0.0
 ```
-
-
-## 4. Creating User(s)
-* (If you should not already downloaded the latest version of OrientDB to your computer do it and unzip it.)
-* Search in the local files (orientdb-communtiy-1.7-rc2/config) for the file `orientdb-server-config.xml`
-* Open it in random Editor and change the user element<br/>
-```xml
-<users>
-	<user resources="*" name="root" password="#######" />
-	<user resources="*" name="sitcomlab" password="#######"/>
-</users>
-```
-* Save and upload the file via FTP to the right server-directory and overwrite the file.
-
-## 5. Creating a new Database
-* If everything is okay, you should be able to use the GUI in your browser. Go to:<br/> [giv-sitcomlab.uni-muenster.de:2480](giv-sitcomlab.uni-muenster.de:2480)
-* A popup should open and ask you for authentication
-* Login with:
-	* Account: `sitcomlab`
-	* Password: `#######`
-* Database: CREATE NEW DATABASE
-	* Name: `IPED-TEST`
-	* Type: `graph`
-	* Storage type: `plocal`
-	* User: `sitcomlab`
-	* Password: `#######`
-* If you created the new database, it should show up in the dropdown-list
-* Select it and login into it
