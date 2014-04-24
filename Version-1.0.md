@@ -1,7 +1,4 @@
-#### Download
-[Link](https://github.com/TobiTobsen92/IPED-Development/releases)
-
-* * * 
+#### Download [Link](https://github.com/TobiTobsen92/IPED-Development/releases)
 
 ## Documentation
 1. [Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/Introduction)<br/>
