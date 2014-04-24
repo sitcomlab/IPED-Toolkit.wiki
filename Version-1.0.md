@@ -4,7 +4,7 @@
 
 * * * 
 
-**Download:** [Link](https://github.com/TobiTobsen92/IPED-Development/releases)
+**Download:** [Version 1.0](https://github.com/TobiTobsen92/IPED-Development/releases)
 
 * * *
 
