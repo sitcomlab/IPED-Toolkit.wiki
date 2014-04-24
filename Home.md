@@ -1,5 +1,3 @@
-**Content**
-
 #### Latest Version (1.0):
 
 1. [Introduction](https://github.com/TobiTobsen92/IPED-Development/wiki/Introduction)<br/>
