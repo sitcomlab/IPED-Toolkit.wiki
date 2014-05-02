@@ -1,4 +1,4 @@
-#### [Version (2.0) in progress](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-2.0)
+#### [In progress Version (2.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-2.0)
 * API Specification
 * bigger graph with new videos
 * better webinterface
