@@ -1,9 +1,10 @@
 #### [In progress: Version (2.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-2.0)
-* API Specification
+* API Specification (in progress)
 * bigger graph with new videos
 * better webinterface
 * remote control (for smartphones or any other device)
 * inserted first overlays
+* map to set the starting point (in progress)
 
 * * *
 
