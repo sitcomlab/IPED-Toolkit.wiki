@@ -5,7 +5,7 @@
 * * * 
 
 #### Download
-[Version 2.0](https://github.com/TobiTobsen92/IPED-Development/releases)
+[Version 3.0](https://github.com/TobiTobsen92/IPED-Development/releases)
 
 * * *
 
