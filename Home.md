@@ -4,7 +4,7 @@
 
 * * *
 
-#### [Version (2.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-2.0)
+#### [Latest Version (2.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-2.0)
 * API Specification (in progress)
 * bigger graph with new videos
 * better webinterface
@@ -14,7 +14,7 @@
 
 * * *
 
-#### [Latest: Version (1.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-1.0)
+#### [Version (1.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-1.0)
 * Server setup
 * graph structure
 * first webinterface
