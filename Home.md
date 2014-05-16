@@ -2,6 +2,8 @@
 * API Specification
 * bigger graph with new videos
 * better webinterface
+* remote control (for smartphones or any other device)
+* inserted first overlays
 
 * * *
 
