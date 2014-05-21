@@ -1,6 +1,7 @@
 #### [In progress: Version (3.0)](https://github.com/TobiTobsen92/IPED-Development/wiki/Version-3.0)
 * API Specification (planned)
 * Overlay functionality (planned)
+* new Neo4J-Database Schema
 
 * * *
 
