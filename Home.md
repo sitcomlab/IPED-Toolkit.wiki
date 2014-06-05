@@ -3,6 +3,7 @@
 * Overlay functionality (planned)
 * New Neo4J-Database Schema
 * Backups for Neo4J-Database
+* Admin Webinterface (planned)
 
 * * *
 
