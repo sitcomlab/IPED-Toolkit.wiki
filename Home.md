@@ -1,5 +1,5 @@
 #### Organization
-* [Jenkins](http://giv-sitcomlab.uni-muenster.de:4711) (same login as ssh)
+* [Jenkins](https://github.com/TobiTobsen92/IPED-Development/wiki/Jenkins)
 
 * * *
 
