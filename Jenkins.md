@@ -23,7 +23,7 @@ Continuous Integration
 8. Set the "Payload URL" to "http://ABC:XYZ@JENKINS_URL:PORT/job/PROJECT_TITLE/build?token=AUTH_TOKEN". "ABC" is the Github user we created in step A.6. XYZ is the according password. Choose the URL and the port accordingly to your server (DNS) setup. Match the PROJECT_TITLE to your Jenkins' project title (remember to url-encode white spaces etc.). Paste the auth token from step B.5. Example: http://github:fCiazIkrZoPuRS@giv-sitcomlab.uni-muenster.de:4711/job/iPED%20Toolkit%20Github/build?token=zFParIBTkFjRnGzmNOh9NDpyYFOvFJuKsCUvZZ1aJYoiMhZQbEvib4280KUO4ps
 9. Set "Content Type" to "application/json".
 10. No "Secret"
-11. Select "Just the push event." and "Active" (cf. screenshot).![](https://github.com/sitcomlab/IPED-Toolkit/raw/master/wiki/Jenkins%210.png)
+11. Select "Just the push event." and "Active" (cf. screenshot).![](https://github.com/sitcomlab/IPED-Toolkit/raw/master/wiki/Jenkins%2010.png)
 12. Save the webhook and test it by pushing something to the master branch.
 
 You may create more Jenkins project as required (e.g., one for the master branch, one for the development branch and so on).
