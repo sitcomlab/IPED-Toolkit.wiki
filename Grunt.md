@@ -56,3 +56,15 @@ module.exports = function(grunt) {
 
 };
 ```
+
+### Package.json
+``` javascript
+{
+  [...]
+  "devDependencies": {
+    "grunt": "~0.4.5",
+    "grunt-targethtml": "~0.2.6"
+  }
+  [...]
+}
+```
