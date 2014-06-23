@@ -1,6 +1,6 @@
 #### Organization
 * [Jenkins](https://github.com/TobiTobsen92/IPED-Development/wiki/Jenkins)
-* Grunt
+* [Grunt](https://github.com/TobiTobsen92/IPED-Development/wiki/Grunt)
 * Trello-Board for planning tasks and steps (SCRUM)
 
 * * *
