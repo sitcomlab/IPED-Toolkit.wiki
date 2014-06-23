@@ -68,3 +68,14 @@ module.exports = function(grunt) {
   [...]
 }
 ```
+
+### First Run
+``` bash
+npm install
+grunt develop
+grunt master
+...
+```
+
+### Jenkins
+Configure Jenkins to run either "grunt master" or "grunt developOnServer".
