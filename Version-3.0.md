@@ -12,10 +12,10 @@
 ## Table of content
 1. [Introduction](../wiki/(V3.0)-Introduction)<br/>
 2. [IVE: How to use](../wiki/(V3.0)-IVE:-How-to-use)<br/>
-3. [Record videos: How to]()
+3. [Record videos: How to](../wiki/)
 4. Documentation<br/>
-4.1 [Setup a Node.js Webserver](../(V3.0)-Setup-a-Node.js-Webserver)<br/>
-4.2 [Setup Neo4J](../(V3.0)-Setup-Neo4J)<br/>
-4.3 [Define a Neo4J-Database-Schema (v3.2)](../(V3.2)-Define-a-Neo4J-Database-Schema)<br/>
-4.4 [Security settings for the Neo4J-Database](../(V3.0)-Security-settings-for-the-Neo4J-Database)<br/>
+4.1 [Setup a Node.js Webserver](../wiki/(V3.0)-Setup-a-Node.js-Webserver)<br/>
+4.2 [Setup Neo4J](../wiki/(V3.0)-Setup-Neo4J)<br/>
+4.3 [Define a Neo4J-Database-Schema (v3.2)](../wiki/(V3.2)-Define-a-Neo4J-Database-Schema)<br/>
+4.4 [Security settings for the Neo4J-Database](../wiki/(V3.0)-Security-settings-for-the-Neo4J-Database)<br/>
 5. [API-Specification](../wiki/(V3.2)-API-Specification)<br/>
