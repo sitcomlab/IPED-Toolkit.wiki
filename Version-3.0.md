@@ -12,7 +12,7 @@
 ## Table of content
 1. [Introduction](../wiki/(V3.0)-Introduction)<br/>
 2. [How to use the IVE](../wiki/(V3.0)-IVE:-How-to-use)<br/>
-3. [How to cut recorded videos with Adobe Premiere Pro CS5.5](../wiki/)
+3. [How to cut recorded videos with Adobe Premiere Pro CS5.5]()
 4. [Installation](../wiki/)
 5. Documentation<br/>
 5.1 [Setup a Node.js Webserver](../wiki/(V3.0)-Setup-a-Node.js-Webserver)<br/>
