@@ -1,6 +1,6 @@
 #### Organization
-* [Jenkins](../Jenkins)
-* [Grunt](../Grunt)
+* [Jenkins](../wiki/Jenkins)
+* [Grunt](../wiki/Grunt)
 * [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
 
 #### Versions
