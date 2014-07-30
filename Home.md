@@ -5,7 +5,7 @@
 
 #### Version v3.0 (in progress)
 1. [Introduction](../wiki/(V3.0)-Introduction)<br/>
-2. [How to use the IVE](../wiki/(V3.0)-IVE:-How-to-use)<br/>
+2. [How to use the IVE](../wiki/(V3.0)-How-to-use-the-IVE)<br/>
 3. [How to cut recorded videos with Adobe Premiere Pro CS5.5](../wiki/(V3.0)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
 4. [Installation](../wiki/)
 5. Documentation<br/>
