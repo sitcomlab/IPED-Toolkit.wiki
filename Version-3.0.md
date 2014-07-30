@@ -1,15 +1,4 @@
-#### Wiki-Navigation
-* [Home](https://github.com/TobiTobsen92/IPED-Development/wiki/home)
-* [First step](https://github.com/TobiTobsen92/IPED-Development/wiki/(V3.0)-Introduction)
-
-* * * 
-
-#### Download
-[Version 3.0](https://github.com/sitcomlab/IPED-Toolkit/releases) (not available at the moment)
-
-* * *
-
-## Table of content
+### Table of contents
 1. [Introduction](../wiki/(V3.0)-Introduction)<br/>
 2. [How to use the IVE](../wiki/(V3.0)-IVE:-How-to-use)<br/>
 3. [How to cut recorded videos with Adobe Premiere Pro CS5.5](../wiki/(V3.0)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
