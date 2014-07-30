@@ -1,10 +1,10 @@
 #### Organization
 * [Jenkins](../Jenkins)
 * [Grunt](../Grunt)
-* Trello-Board for planning tasks and steps (SCRUM)
+* [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
 
 #### Versions
-[v3.0](../Version-3.0) (currently in progress) 
+[v3.0](../Version-3.0) (in progress)
 * Backend
 * Frontend
 * Overlay functionality
