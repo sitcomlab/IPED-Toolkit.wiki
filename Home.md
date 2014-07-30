@@ -4,7 +4,7 @@
 * [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
 
 #### Versions
-[v3.0](../Version-3.0) (in progress)
+[v3.0](../wiki/Version-3.0) (in progress)
 * Backend
 * Frontend
 * Overlay functionality
