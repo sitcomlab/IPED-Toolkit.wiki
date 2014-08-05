@@ -22,6 +22,7 @@
 * [Jenkins](../wiki/Jenkins)
 * [Grunt](../wiki/Grunt)
 * [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
+* [Project structure](../wiki/project-structure)
 
 ###### Notes, Documentations, Settings
 1. [Setup a Node.js Webserver](../wiki/(V3.0)-Setup-a-Node.js-Webserver)
