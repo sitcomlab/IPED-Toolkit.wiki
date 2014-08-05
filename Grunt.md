@@ -1,9 +1,13 @@
-The JavaScript Task Runner
+#### Table of Contents
+1. [Installation](#1-installation)
+2. [Configuration](#2-configuration)
 
-## Installation
+* * * 
+
+## 1. Installation
 [Grunt Introduction](http://gruntjs.com/getting-started)
 
-## Configuration
+## 2. Configuration
 ### Gruntfile.js
 ``` javascript
 module.exports = function(grunt) {
