@@ -1,6 +1,6 @@
 #### Table of Contents
-1. [project structure on GitHub](#1-project-structure-on-github)
-2. [project structure on server](#2-project-structure-on-server)
+1. [Project structure on GitHub](#1-project-structure-on-github)
+2. [Project structure on server](#2-project-structure-on-server)
 
 * * * 
 
