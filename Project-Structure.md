@@ -1,4 +1,10 @@
-project structure on GitHub:
+#### Table of Contents
+1. [project structure on GitHub](#1-project-structure-on-github)
+2. [project structure on server](#2-project-structure-on-server)
+
+* * * 
+
+## Project structure on GitHub
 
 ```
 - server
@@ -31,7 +37,9 @@ project structure on GitHub:
 - REAMDME.md <!-- for the Github Repository -->
 ```
 
-project structure on server (after Jenkins, Grunt and Aglio):
+## Project structure on server
+(after Jenkins, Grunt and Aglio)
+
 ```
 - node-modules <!-- all installed global node-packages -->
 ---------- ... <!-- node-packages -->
