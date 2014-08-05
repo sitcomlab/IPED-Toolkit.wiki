@@ -1,4 +1,3 @@
-# Grunt
 The JavaScript Task Runner
 
 ## Installation
