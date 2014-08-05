@@ -1,6 +1,7 @@
 #### Table of Contents
-A. [Installation](#a-installation)
-B. [Create Project](#b-create-project)
+
+1. [Installation](#a-installation)
+2. [Create Project](#b-create-project)
 
 * * * 
 
