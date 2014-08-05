@@ -4,7 +4,7 @@
 
 * * * 
 
-## Project structure on GitHub
+## 1. Project structure on GitHub
 
 ```
 - server
@@ -37,7 +37,7 @@
 - REAMDME.md <!-- for the Github Repository -->
 ```
 
-## Project structure on server
+## 2. Project structure on server
 (after Jenkins, Grunt and Aglio)
 
 ```
