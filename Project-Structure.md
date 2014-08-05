@@ -5,6 +5,7 @@
 * * * 
 
 ## 1. Project structure on GitHub
+(GitHub Repository)
 
 ```
 - server
@@ -59,6 +60,9 @@
 ------ server.cert <!-- will hold our security settings -->
 ------ server.keys <!-- will hold our security settings -->
 - public <!-- handle the website -->
+------ media <!-- contains media from original path: /home/sitcomlab/media -->
+------------ image <!-- contains pictures -->
+------------ videos <!-- contains videos -->
 ------ libs <!-- client-side libraries -->
 ------ api <!-- API-Specification -->
 ------------ index.html <!-- rendered API-Specification -->
