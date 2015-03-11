@@ -3,7 +3,7 @@
 The following commands let you easily add video-nodes to the Neo4J-Database to get access to the videos in the IPED-Backend. Before you can add videos to a new Location, which you want to create in the IPED-Backend, it is necessary to prepare the videos in the Database. Go to the webconsole of Neo4J (usually `http://localhost:7474/` ) and insert the 3 parts, one by one without the uncommented lines (e.g. "# city center"). After this step is possible to select the videos in the Backend for a Location.
 
 ### Attention
-Please make sure, that you use the right path `/media/video/<<FILENAME>>` and without any dataformat (e.g. `/media/video/<<FILENAME>>.mp4` => `/media/video/<<FILENAME>>`). If you want to add multiple videos, please make sure, that you use incremental numbers (e.g. `CREATE (v1:Video ... ) CREATE (v2:Video ... )`), so that every video is unique.<br><br>
+Please make sure, that you use the right path `/media/video/<<FILENAME>>` and without any dataformat (e.g. `/media/video/<<FILENAME>>.mp4` => `/media/video/<<FILENAME>>`). If you want to add multiple videos, please make sure, that you use incremental numbers (e.g. `CREATE (v1:Video ... ) CREATE (v2:Video ... )`), so that every video-node is unique.<br><br>
 
 
 
