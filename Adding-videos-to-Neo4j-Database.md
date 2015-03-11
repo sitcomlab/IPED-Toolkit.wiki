@@ -50,4 +50,4 @@ CREATE (v34:Video {name: "GEO1 - 2. Stock (Treppenhaus)", url: "/media/video/geo
 CREATE (v35:Video {name: "GEO1 - Erdgeschoss (Hörsaal)", url: "/media/video/geo1-erdgeschoss-hoersaal", description: "", date: "No date available"})
 ```
 
-After it is possible to choose the videos in the Backend. Please make sure, that you use the right path `/media/video/<<FILENAME>>` and without any dataformat (e.g. `/media/video/<<FILENAME>>.mp4` -> `/media/video/<<FILENAME>>)
+After it is possible to choose the videos in the Backend. Please make sure, that you use the right path `/media/video/<<FILENAME>>` and without any dataformat (e.g. `/media/video/<<FILENAME>>.mp4` -> `/media/video/<<FILENAME>>`)
