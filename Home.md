@@ -29,3 +29,4 @@
 2. [Setup Neo4J](../wiki/(V3.0)-Setup-Neo4J)
 3. [Define a Neo4J-Database-Schema (v3.2)](../wiki/(V3.2)-Define-a-Neo4J-Database-Schema)
 4. [Security settings for the Neo4J-Database](../wiki/(V3.0)-Security-settings-for-the-Neo4J-Database)
+5. [Adding videos to Neo4J (Preparation for Backend)](../wiki/Adding-videos-to-Neo4j-Database)
