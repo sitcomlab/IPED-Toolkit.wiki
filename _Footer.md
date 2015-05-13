@@ -1,2 +1,2 @@
-**iPED Development 2014** [Sitcom Lab](http://www.uni-muenster.de/Geoinformatics/en/sitcom/), [Institute for Geoinformatics](http://www.uni-muenster.de/Geoinformatics/en/), [University of Muenster](http://www.uni-muenster.de/en/)<br/>
+**iPED Development 2015** [Sitcom Lab](http://www.uni-muenster.de/Geoinformatics/en/sitcom/), [Institute for Geoinformatics](http://www.uni-muenster.de/Geoinformatics/en/), [University of Muenster](http://www.uni-muenster.de/en/)<br/>
 **Contributors** [Nicholas Schiestel](http://github.com/nicho90), [Morin Ostkamp](http://github.com/mostkamp),  [Tobias Brüggentisch](http://github.com/TobiTobsen92)
