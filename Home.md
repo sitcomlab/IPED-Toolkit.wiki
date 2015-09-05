@@ -1,6 +1,6 @@
-#### Version v3.0 (in progress)
-1. [Introduction](../wiki/(V3.0)-Introduction)
-2. [How to use the IVE (Guide)](../wiki/(V3.0)-How-to-use-the-IVE)
+#### Version v3.2
+1. [Introduction](../wiki/Introduction)
+2. [How to use the IVE (Guide)](../wiki/How-to-use-the-IVE)
 3. [How to record panorama videos (Guide)](../wiki/) (planned)
 4. [How to cut recorded videos with Adobe Premiere Pro CS5.5 (Guide)](https://github.com/sitcomlab/public/wiki/(Guide)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
 5. [Installation (Guide)](../wiki/(V3.0)-Installation)
