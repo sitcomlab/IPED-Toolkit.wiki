@@ -7,14 +7,6 @@
 6. [Documentation](http://giv-sitcomlab.uni-muenster.de:8081/doc/)
 7. [API-Specification v3.2](http://giv-sitcomlab.uni-muenster.de:8081/api/)
 
-##### About this Version
-* developed Backend
-* developed Frontend
-* implemented Overlay functionality
-* new API Specification
-* new Neo4J-Database Schema
-* defined Backups for Neo4J-Database
-
 * * * 
 
 ##### Only for developers
