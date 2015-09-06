@@ -3,7 +3,7 @@
 2. [How to use the IVE (Guide)](../wiki/How-to-use-the-IVE)
 3. [How to record panorama videos (Guide)](../wiki/) (planned)
 4. [How to cut recorded videos with Adobe Premiere Pro CS5.5 (Guide)](https://github.com/sitcomlab/public/wiki/(Guide)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
-5. [Installation (Guide)](../wiki/(V3.0)-Installation)
+5. [Installation (Guide)](../wiki/Installation)
 6. [Documentation](http://giv-sitcomlab.uni-muenster.de:8081/doc/)
 7. [API-Specification v3.2](http://giv-sitcomlab.uni-muenster.de:8081/api/)
 
@@ -17,8 +17,8 @@
 * [Project structure](../wiki/project-structure)
 
 ###### Notes, Documentations, Settings
-1. [Setup a Node.js Webserver](../wiki/(V3.0)-Setup-a-Node.js-Webserver)
-2. [Setup Neo4J](../wiki/(V3.0)-Setup-Neo4J)
-3. [Define a Neo4J-Database-Schema (v3.2)](../wiki/(V3.2)-Define-a-Neo4J-Database-Schema)
-4. [Security settings for the Neo4J-Database](../wiki/(V3.0)-Security-settings-for-the-Neo4J-Database)
+1. [Setup a Node.js Webserver](../wiki/Setup-a-Node.js-Webserver)
+2. [Setup Neo4J](../wiki/Setup-Neo4J)
+3. [Define a Neo4J-Database-Schema (v3.2)](../wiki/Define-a-Neo4J-Database-Schema)
+4. [Security settings for the Neo4J-Database](../wiki/Security-settings-for-the-Neo4J-Database)
 5. [Adding videos to Neo4j-Database (Preparation for Backend)](../wiki/Adding-videos-to-Neo4j-Database-(Preparation-for-Backend))
