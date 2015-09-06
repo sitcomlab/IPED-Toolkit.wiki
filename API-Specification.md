@@ -1,0 +1,2 @@
+* Master-Branch: [http://giv-sitcomlab.uni-muenster.de:8080/api/](http://giv-sitcomlab.uni-muenster.de:8080/api/)
+* Develop-Branch: [http://giv-sitcomlab.uni-muenster.de:8081/api/](http://giv-sitcomlab.uni-muenster.de:8081/api/)
