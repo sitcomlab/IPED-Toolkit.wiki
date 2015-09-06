@@ -15,6 +15,7 @@
 * [Grunt](../wiki/Grunt)
 * [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
 * [Project structure](../wiki/project-structure)
+* [Apiary.io](http://docs.ipedv32.apiary.io) for defining API-Specification (v3.2)
 
 ###### Notes, Documentations, Settings
 1. [Setup a Node.js Webserver](../wiki/Setup-a-Node.js-Webserver)
