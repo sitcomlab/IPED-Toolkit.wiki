@@ -4,8 +4,8 @@
 3. [How to record panorama videos (Guide)](../wiki/) (planned)
 4. [How to cut recorded videos with Adobe Premiere Pro CS5.5 (Guide)](https://github.com/sitcomlab/public/wiki/(Guide)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
 5. [Installation (Guide)](../wiki/Installation)
-6. [Documentation](http://giv-sitcomlab.uni-muenster.de:8081/doc/)
-7. [API-Specification v3.2](http://giv-sitcomlab.uni-muenster.de:8081/api/)
+6. [Documentation](../wiki/Documentation)
+7. [API-Specification v3.2](../wiki/API-Specification)
 
 * * * 
 
