@@ -4,7 +4,7 @@
 3. [How to cut recorded videos with Adobe Premiere Pro CS5.5 (Guide)](https://github.com/sitcomlab/public/wiki/(Guide)-How-to-cut-recorded-videos-with-Adobe-Premiere-Pro-CS5.5)
 4. [Installation (Guide)](../wiki/Installation)
 5. [Documentation](../wiki/Documentation)
-6. [API-Specification v3.2](../wiki/API-Specification)
+6. [API-Specification v3.3](../wiki/API-Specification)
 
 * * * 
 
@@ -14,11 +14,11 @@
 * [Grunt](../wiki/Grunt)
 * [Trello-Board](http://www.trello.com) for planning tasks and steps (SCRUM)
 * [Project structure](../wiki/project-structure)
-* [Apiary.io](http://docs.ipedv32.apiary.io) for defining API-Specification (v3.2)
+* [Apiary.io](http://docs.ipedv32.apiary.io) for defining API-Specification (v3.3)
 
 ###### Notes, Documentations, Settings
 1. [Setup a Node.js Webserver](../wiki/Setup-a-Node.js-Webserver)
 2. [Setup Neo4J](../wiki/Setup-Neo4J)
-3. [Define a Neo4J-Database-Schema (v3.2)](../wiki/Define-a-Neo4J-Database-Schema)
+3. [Define a Neo4J-Database-Schema (v3.3)](../wiki/Define-a-Neo4J-Database-Schema)
 4. [Security settings for the Neo4J-Database](../wiki/Security-settings-for-the-Neo4J-Database)
 5. [Adding videos to Neo4j-Database (Preparation for Backend)](../wiki/Adding-videos-to-Neo4j-Database-(Preparation-for-Backend))
