@@ -3,6 +3,7 @@
 2. [Installation](../wiki/Installation)
 3. [Documentation](../wiki/Documentation)
 4. [API-Specification v3.3](../wiki/API-Specification)
+5. [User manual](../wiki/User-manual)
 
 * * * 
 
