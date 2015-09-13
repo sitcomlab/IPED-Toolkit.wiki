@@ -7,6 +7,6 @@
 1.4. Create an Overlay <br>
 2. Frontend
 3. Remote Control
-4. Plugins
+4. Plugins <br>
 4.1. MIA (Gesture Recognition) <br>
 4.2. Voice Control System <br>
