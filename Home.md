@@ -1,6 +1,6 @@
 #### Version v3.3
 1. [Introduction](../wiki/Introduction)
-2. [Installation (Guide)](../wiki/Installation)
+2. [Installation](../wiki/Installation)
 3. [Documentation](../wiki/Documentation)
 4. [API-Specification v3.3](../wiki/API-Specification)
 
