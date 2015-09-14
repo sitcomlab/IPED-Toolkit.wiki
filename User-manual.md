@@ -6,7 +6,7 @@
 1.3. [Create a Video](../wiki/Backend) <br>
 1.4. [Create an Overlay](../wiki/Backend) <br>
 2. [Frontend](../wiki/Frontend)
-3. [Remote Control)(../wiki/Remote)
+3. [Remote Control](../wiki/Remote)
 4. [Plugins](../wiki/Plugins) <br>
 4.1. [MIA (Gesture Recognition)](../wiki/Plugins) <br>
 4.2. [Voice Control System](../wiki/Plugins) <br>
