@@ -55,7 +55,7 @@ neo4j start
 `sudo apt-get install nano`
 * Open the propertie-file<br/>
 `sudo nano neo4j-server.properties`
-* and uncommend the following line:<br/>
+* and uncommend the line `org.neo4j.server.webserver.address=0.0.0.0`, like this:<br/>
 ``` Bash
 # http port (for all data, administrative, and UI access)
 org.neo4j.server.webserver.port=7474
@@ -63,6 +63,6 @@ org.neo4j.server.webserver.port=7474
 #let the webserver only listen on the specified IP. Default
 #is localhost (only accept local connections). Uncomment to allow
 #any connection.
-#org.neo4j.server.webserver.address=0.0.0.0
+org.neo4j.server.webserver.address=0.0.0.0
 ```
 * After that you should be able to see the webinterface, running at:<br/> [http://giv-sitcomlab.uni-muenster.de:7474](http://giv-sitcomlab.uni-muenster.de:7474)
