@@ -1,2 +1,1 @@
-* Master-Branch: [http://giv-sitcomlab.uni-muenster.de:8080/api/](http://giv-sitcomlab.uni-muenster.de:8080/api/)
-* Develop-Branch: [http://giv-sitcomlab.uni-muenster.de:8081/api/](http://giv-sitcomlab.uni-muenster.de:8081/api/)
+You can find the API-Specification with JSON-Examples (about required properties, conditions and the server-routes) under the following address `/api` of your local server (e.g. `http://localhost:8080/api`). Make sure, that you build the project with `grunt master` to build the API-Specification from the apiary-Blueprint-Document (the filename is `apiary.apib`). If there is a problem with the rendering, you can also try read the blueprint as a Markdown-Dokument.
