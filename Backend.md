@@ -1,9 +1,9 @@
-1. [Create a Location](#1-create-a-location)
-2. [Create a Relationship between 2 Locations](#1.2-Create-a-Relationship-between-2-Locations)   
-3. [Create a Video](#3.3-Create-a-Video)
-4. Create an Overlay  
+1.1 [Create a Location](#1.1-create-a-location)
+1.2 [Create a Relationship between 2 Locations](#1.2-Create-a-Relationship-between-2-Locations)   
+1.3 [Create a Video](#3.3-Create-a-Video)
+1.4 Create an Overlay  
 
-# 1 Create a Location
+# 1.1 Create a Location
 
 Locations are used to relate the IPED data to a fixed spatial reference point. Every data entered into the system will be related to a spatial location on the map. This is needed to create relationships among the data.  
 
