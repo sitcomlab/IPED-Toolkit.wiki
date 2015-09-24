@@ -1,4 +1,4 @@
-1. [Create a Location](#1-Create-a-Location)
+1. [Create a Location](#1-create-a-location)
 2. [Create a Relationship between 2 Locations](#1.2-Create-a-Relationship-between-2-Locations)   
 3. [Create a Video](#3.3-Create-a-Video)
 4. Create an Overlay  
