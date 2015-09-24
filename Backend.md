@@ -1,0 +1,15 @@
+# 1.1 Create a Location
+
+Locations are used to relate the IPED data to a fixed spatial reference point. Every data entered into the system will be related to a spatial location on the map. This is needed to create relationships among the data.  
+
+You can add a new location by right-clicking onto the map and afterwards selecting the context menu entry "Add new location". A popup window will appear in which you can enter your data as needed.   
+
+![Add location window](https://github.com/sitcomlab/IPED-Toolkit/blob/MIA/wiki/user-manual/window_create_location.PNG)
+
+Beside adding the locations name, description and tags you can select an already existing video footage for the location from a dropdown menu. However, you can create a new video footage using the button "Add new video footage" (an introduction on how to create a new video will is given in section 1.3).  
+You are also able to add overlays to the location, which will then be visualized on top of the footage in the frontend. It is possible to add more than one overlay. As with the video footages you can add new ones or make use of previously created ones.
+Use the button "Save" at the bottom of the window to save your changes to the systems underlying database.
+
+
+
+
