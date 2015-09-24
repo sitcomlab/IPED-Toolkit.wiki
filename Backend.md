@@ -1,4 +1,9 @@
-# 1.1 Create a Location
+1. [Create a Location](#1-Create-a-Location)
+2. Create a Relationship between 2 Locations   
+3. Create a Video  
+4. Create an Overlay  
+
+## 1 Create a Location
 
 Locations are used to relate the IPED data to a fixed spatial reference point. Every data entered into the system will be related to a spatial location on the map. This is needed to create relationships among the data.  
 
@@ -10,6 +15,4 @@ Beside adding the locations name, description and tags you can select an already
 You are also able to add overlays to the location, which will then be visualized on top of the footage in the frontend. It is possible to add more than one overlay. As with the video footages you can add new ones or make use of previously created ones.
 Use the button "Save" at the bottom of the window to save your changes to the systems underlying database.
 
-
-
-
+# 1.2 Create a Relationship between 2 Locations
