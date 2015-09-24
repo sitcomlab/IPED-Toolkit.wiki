@@ -16,3 +16,13 @@ You are also able to add overlays to the location, which will then be visualized
 Use the button "Save" at the bottom of the window to save your changes to the systems underlying database.
 
 # 1.2 Create a Relationship between 2 Locations
+
+Relationships are used to allow navigating between the different locations. When using the remote for navigating from one location to another, only locations which are referenced by the current lcoation can be selected.
+
+![Adding a new relationship](https://github.com/sitcomlab/IPED-Toolkit/blob/MIA/wiki/user-manual/context_menue_new_relationship.PNG)
+
+To add a new relationship, right-click on one of the two markers corresponding to the locations you want to interrelate to open the context menu. As shown in the graphic above you can add relations in both directions, either starting or ending at the location selected.  
+Hence to create a bidirectional relationship between two locations you have to add both a relationship pointing from location A to B and a relationship pointing from B to A.
+
+
+
