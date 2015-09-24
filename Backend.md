@@ -32,6 +32,15 @@ As shown in the graphic above you can add relations in both directions, either s
 
 Locations and relationships are fine to add semantics to your data, but to use the IPED-Toolkit for immersive applications you need to add videos which can be displayed in the frontend according to the current location. If there are no video footages yet you can or like to use, you have to create them on your own.
 
-1. First of all, open the add location window as described in [section 1](#1-create-a-location).
+![Add new video](https://github.com/sitcomlab/IPED-Toolkit/blob/MIA/wiki/user-manual/window_add_video.PNG)
+
+1. First of all, open the "add new location"-window as described in [section 1](#1-create-a-location) and select the "Add" button inside the group "Video footage".
+
+2. As shown in the graphic you can enter a name, a date, a description and tags for the video. 
+
+3. The video itself is specified using the URL attribute, where you have to enter the path to the video files. 
+
+3. Due to browser compatibility purposes the videos have to be in either the MP4 or OGV format. It is very important to miss out the file extension when entering a videos URL, the system automatically looks for files of both formats using the filename given in the URL attribute.   
+For instance the URL "127.0.0.1/media/dummy-video" will cause the system to look for the files dummy-video.mp4 and dummy-video.ogv.
 
 
