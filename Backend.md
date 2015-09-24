@@ -7,22 +7,31 @@
 
 Locations are used to relate the IPED data to a fixed spatial reference point. Every data entered into the system will be related to a spatial location on the map. This is needed to create relationships among the data.  
 
-You can add a new location by right-clicking onto the map and afterwards selecting the context menu entry "Add new location". A popup window will appear in which you can enter your data as needed.   
-
 ![Add location window](https://github.com/sitcomlab/IPED-Toolkit/blob/MIA/wiki/user-manual/window_create_location.PNG)
 
-Beside adding the locations name, description and tags you can select an already existing video footage for the location from a dropdown menu. However, you can create a new video footage using the button "Add new video footage" (an introduction on how to create a new video will is given in section 1.3).  
-You are also able to add overlays to the location, which will then be visualized on top of the footage in the frontend. It is possible to add more than one overlay. As with the video footages you can add new ones or make use of previously created ones.
-Use the button "Save" at the bottom of the window to save your changes to the systems underlying database.
+1. You can add a new location by right-clicking onto the map and afterwards selecting the context menu entry "Add new location". A popup window will appear in which you can enter your data as needed.  
 
-# 1.2 Create a Relationship between 2 Locations
+2. Beside adding the locations name, description and tags you can select an already existing video footage for the location from a dropdown menu. However, you can create a new video footage using the button "Add new video footage" (an introduction on how to create a new video will is given in section 1.3).  
+
+3. You are also able to add overlays to the location, which will then be visualized on top of the footage in the frontend. It is possible to add more than one overlay. As with the video footages you can add new ones or make use of previously created ones.
+
+4. Use the button "Save" at the bottom of the window to save your changes to the systems underlying database.
+
+# 2. Create a Relationship between 2 Locations
 
 Relationships are used to allow navigating between the different locations. When using the remote for navigating from one location to another, only locations which are referenced by the current lcoation can be selected.
 
 ![Adding a new relationship](https://github.com/sitcomlab/IPED-Toolkit/blob/MIA/wiki/user-manual/context_menue_new_relationship.PNG)
 
-To add a new relationship, right-click on one of the two markers corresponding to the locations you want to interrelate to open the context menu. As shown in the graphic above you can add relations in both directions, either starting or ending at the location selected.  
-Hence to create a bidirectional relationship between two locations you have to add both a relationship pointing from location A to B and a relationship pointing from B to A.
+1. To add a new relationship, right-click on one of the two markers corresponding to the locations you want to interrelate to open the context menu.  
+As shown in the graphic above you can add relations in both directions, either starting or ending at the location selected.  
 
+2. To create a bidirectional relationship between two locations you have to add both a relationship pointing from location A to B and a relationship pointing from B to A.
+
+# 3. Create a Video
+
+Locations and relationships are fine to add semantics to your data, but to use the IPED-Toolkit for immersive applications you need to add videos which can be displayed in the frontend according to the current location. If there are no video footages yet you can or like to use, you have to create them on your own.
+
+1. First of all, open the add location window as described in [section 1](#1-create-a-location).
 
 
