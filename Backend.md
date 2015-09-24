@@ -41,6 +41,6 @@ Locations and relationships are fine to add semantics to your data, but to use t
 3. The video itself is specified using the URL attribute, where you have to enter the path to the video files. 
 
 3. Due to browser compatibility purposes the videos have to be in either the MP4 or OGV format. It is very important to miss out the file extension when entering a videos URL, the system automatically looks for files of both formats using the filename given in the URL attribute.   
-For instance the URL "127.0.0.1/media/dummy-video" will cause the system to look for the files dummy-video.mp4 and dummy-video.ogv.
+For instance the URL "127.0.0.1/media/dummy" will cause the system to look for the files dummy.mp4 and dummy.ogv.
 
 
